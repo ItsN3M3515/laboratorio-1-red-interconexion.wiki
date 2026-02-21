@@ -47,3 +47,5 @@ Diseñar una topología de red que permita integrar dispositivos domésticos con
 ## 📌 Nota
 
 La documentación fue estructurada en formato Wiki para presentar de manera organizada el desarrollo técnico del laboratorio.
+
+Integrantes del equipo: Sebastian Quintero, Pia Aroor y Pablo Tamayo
