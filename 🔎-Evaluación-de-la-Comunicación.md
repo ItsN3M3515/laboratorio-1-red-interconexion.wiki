@@ -16,3 +16,19 @@ Se verificó:
 ---
 
 ## 🖧 Comando Ping
+
+Permite verificar conectividad usando ICMP.
+
+---
+
+## 🌐 Navegador Web
+
+Acceso desde los dispositivos del hogar a:
+http://disneyplus.com/
+
+
+Validando:
+
+- Resolución DNS.
+- Conexión TCP.
+- Carga del servicio HTTP.
