@@ -1,4 +1,4 @@
-# 🏠🌐 Proyecto de Redes – Navegación a Disney+
+# 🏠🌐 Laboratorio de Redes – Navegación a Disney+
 
 Bienvenido a la documentación del laboratorio desarrollado en **Cisco Packet Tracer**, cuyo objetivo es diseñar e implementar una red doméstica que permita la navegación hacia un servicio en la nube (disneyplus.com), demostrando técnicamente el flujo de datos bajo los modelos OSI y TCP/IP.
 
